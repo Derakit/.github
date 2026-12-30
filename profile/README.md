@@ -19,7 +19,7 @@ Jasa pembuatan website dan aplikasi mobile, dari diskusi pertama sampai siap dip
 
 | Website | Aplikasi mobile | Maintenance |
 |---|---|---|
-| Dari halaman profil sampai sistem informasi yang lengkap. Rapi di HP maupun laptop. | Aplikasi Android dan iOS yang mudah dipakai, sampai rilis ke store. | Perbaikan error, penambahan fitur, dan pemantauan rutin. |
+| Dari halaman profil sampai sistem informasi yang lengkap. | Aplikasi Android dan iOS yang mudah dipakai, sampai rilis ke store. | Perbaikan error, penambahan fitur, dan pemantauan rutin. |
 
 ## Beberapa proyek kami
 
